@@ -23,3 +23,8 @@ source db_generator/bin/activate
 pip install -r dependencies.txt
 pip install .
 ```
+
+# Usage
+See...
+1. [investor_returns](https://github.com/nickeisenberg/DatabaseGenerator/wiki/investor_returns) 
+2. [parents_and_children](https://github.com/nickeisenberg/DatabaseGenerator/wiki/parents_and_children) 
