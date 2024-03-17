@@ -1,7 +1,7 @@
 The goal of this repo is to help people get practice with SQL. There are plenty
 of online resources for this however, this repo will allow you practice on your
 own machine, %100 locally. The generation of a database will give the user the
-opportunity to become familiar with
+opportunity to become familiar with.
 
 * Python and SQL integration,
 * creation of a SQL server, ie mysql, postgresql, sqlite, etc.,
