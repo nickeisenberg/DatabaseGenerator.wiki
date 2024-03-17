@@ -13,3 +13,13 @@ Often, online tutorial-sites have a built-in SQL interpreter as well
 as built in databases and so only the last bullet point above is 
 addressed. Below are the listed subdirectories that correspond to a 
 database generator.
+
+# Installation
+```
+git clone https://github.com/nickeisenberg/DatabaseGenerator.git
+cd DatabaseGenerator
+python3 -m venv db_generator
+source db_generator/bin/activate
+pip install -r dependencies.txt
+pip install .
+```
